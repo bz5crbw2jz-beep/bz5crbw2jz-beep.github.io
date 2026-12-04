@@ -1,3 +1,6 @@
-# Trafik Front Lift: Motor — geliştirici sitesi
+# Muhammet Yasin Kuş — geliştirici sitesi
 
-Oyunun tanıtım sayfası (index.html) ve AdMob doğrulama dosyası (app-ads.txt).
+Oyunların tanıtım sayfası (index.html) ve AdMob doğrulama dosyası (app-ads.txt).
+
+- Trafik Front Lift: Motor — com.trafikfrontlift.motor
+- Piti Pop: Bubble Rescue — com.balonpatlat.game
